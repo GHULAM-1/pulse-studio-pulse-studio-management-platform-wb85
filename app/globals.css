@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent-color: #10b981; /* emerald-500 */
+}
+
+html {
+  font-family: 'Inter', sans-serif;
+}
+
+body.dark {
+  background-color: #1e293b; /* Slate-950 */
+  color: #f1f5f9; /* Slate-100 */
+}
+
+code {
+  color: var(--accent-color);
+}
